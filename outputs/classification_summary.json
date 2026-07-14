@@ -1,0 +1,35 @@
+{
+  "task": "classification",
+  "dataset": "Breast Cancer Wisconsin",
+  "n_samples": 569,
+  "n_features": 30,
+  "classes": [
+    "malignant",
+    "benign"
+  ],
+  "test_size": 0.25,
+  "best_model": "Logistic Regression",
+  "metrics": {
+    "Logistic Regression": {
+      "Accuracy": 0.965034965034965,
+      "Precision": 0.9885057471264368,
+      "Recall": 0.9555555555555556,
+      "F1": 0.9717514124293786,
+      "ROC-AUC": 0.9976939203354298
+    },
+    "Decision Tree": {
+      "Accuracy": 0.9230769230769231,
+      "Precision": 0.9647058823529412,
+      "Recall": 0.9111111111111111,
+      "F1": 0.9371428571428572,
+      "ROC-AUC": 0.9425576519916145
+    },
+    "Random Forest": {
+      "Accuracy": 0.958041958041958,
+      "Precision": 0.9666666666666667,
+      "Recall": 0.9666666666666667,
+      "F1": 0.9666666666666667,
+      "ROC-AUC": 0.9951781970649896
+    }
+  }
+}
